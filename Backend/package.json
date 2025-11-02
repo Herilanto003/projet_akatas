@@ -1,0 +1,43 @@
+{
+  "name": "express-prisma-mysql-backend",
+  "version": "1.0.0",
+  "description": "Express.js backend with Prisma ORM and MySQL authentication services",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "node src/server.js",
+    "build:front": "npm --prefix ../frontend run build",
+    "check-jaas": "node bin/check-jaas-config.js"
+  },
+  "keywords": [
+    "express",
+    "prisma",
+    "mysql",
+    "authentication",
+    "backend"
+  ],
+  "author": "Backend Developer",
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "^6.16.2",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "googleapis": "^121.0.0",
+    "jose": "^6.1.0",
+    "jsonwebtoken": "^9.0.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.5.2",
+    "pdfkit": "^0.13.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "prisma": "^6.16.1"
+  }
+}
